@@ -37,13 +37,13 @@ make vendor                        # Install/update dependencies (uses symfony c
 
 ## Code Standards
 
-- **PHP Version**: Requires PHP 8.1+
-- **Coding Standards**: Uses ergebnis/php-cs-fixer-config with PHP 8.1 ruleset
+- **PHP Version**: Requires PHP 8.2+
+- **Coding Standards**: Uses ergebnis/php-cs-fixer-config with PHP 8.2 ruleset
   - File headers with copyright notice required
   - Concat spacing: no spaces (`$a.$b` not `$a . $b`)
   - Native function invocation with @compiler_optimized
 - **Static Analysis**: PHPStan level max with baseline file
-- **Testing**: PHPUnit 10.5 with PHP 8 attributes (#[Test], #[DataProvider], etc.)
+- **Testing**: PHPUnit 11.5/12 with PHP 8 attributes (#[Test], #[DataProvider], etc.)
 
 ## Testing Conventions
 

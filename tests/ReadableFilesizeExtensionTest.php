@@ -78,7 +78,7 @@ final class ReadableFilesizeExtensionTest extends TestCase
     }
 
     #[Test]
-    #[DataProvider('readableFilesizeProvider')]
+    #[DataProvider('readableFileSizeProvider')]
     public function readableFilesize(string $expected, int $precision, float|int $value): void
     {
         $extension = new ReadableFilesizeExtension();
