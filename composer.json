@@ -21,8 +21,8 @@
         "webmozart/assert": "^1.11 || ^2.0"
     },
     "require-dev": {
-        "ergebnis/data-provider": "^3.0",
-        "ergebnis/php-cs-fixer-config": "^6.0",
+        "ergebnis/data-provider": "^3.9",
+        "ergebnis/php-cs-fixer-config": "^6.69",
         "phpstan/phpstan": "^2.1",
         "phpunit/phpunit": "^11.5 || ^12.5",
         "rector/rector": "^2.3"
