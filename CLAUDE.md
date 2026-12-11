@@ -43,7 +43,7 @@ make vendor                        # Install/update dependencies (uses symfony c
   - Concat spacing: no spaces (`$a.$b` not `$a . $b`)
   - Native function invocation with @compiler_optimized
 - **Static Analysis**: PHPStan level max with baseline file
-- **Testing**: PHPUnit 10.5 with PHP 8 attributes (#[Test], #[DataProvider], etc.)
+- **Testing**: PHPUnit 11.5/12 with PHP 8 attributes (#[Test], #[DataProvider], etc.)
 
 ## Testing Conventions
 
